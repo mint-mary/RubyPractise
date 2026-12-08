@@ -26,7 +26,7 @@
 | 6 | grade_analyzer | ✅ Виконано |[lab06](./lab06)|
 | 7 | OrderProcessor | ✅ Виконано | [lab07](./lab07/orderProcessor.rb) |
 | 8 | UserValidator | ✅ Виконано  | [lab08](./lab08/userValidator.rb) |
-| 9 | EventBus | ⬜ Не розпочато | — |
+| 9 | EventBus | ✅ Виконано |  [lab09](./lab09/eventBus.rb) | |
 
 **Позначення статусів:**
 
