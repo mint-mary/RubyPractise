@@ -25,7 +25,7 @@
 | 5 | ExpenseTracker | ✅ Виконано | [lab05](./lab05) |
 | 6 | grade_analyzer | ✅ Виконано |[lab06](./lab06)|
 | 7 | OrderProcessor | ✅ Виконано | [lab07](./lab07/orderProcessor.rb) |
-| 8 | UserValidator | ⬜ Не розпочато | — |
+| 8 | UserValidator | ✅ Виконано  | [lab08](./lab08/userValidator.rb) |
 | 9 | EventBus | ⬜ Не розпочато | — |
 
 **Позначення статусів:**
